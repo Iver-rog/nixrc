@@ -4,6 +4,8 @@
     enable = true;
     vimAlias = true;
     defaultEditor = true;
+    withPython3 = true;
+    withRuby = true;
     plugins = with pkgs.vimPlugins; [
       vim-tmux-navigator
       nvim-treesitter.withAllGrammars

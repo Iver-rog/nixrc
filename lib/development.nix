@@ -8,7 +8,6 @@
     # tmux - handled by lib-home/tmux.nix
     git
     gh
-    nixfmt-classic
     devenv
     git-credential-manager
     claude-code

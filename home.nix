@@ -54,14 +54,17 @@
 
   programs.git = {
     enable = true;
-    userName = "iver";
-    userEmail = "iverrog@gmail.com";
-    diff-so-fancy = {
-      enable = true;
+    settings = {
+      user.name = "iver";
+      user.email = "iverrog@gmail.com";
+      credential.helper = "manager";
+      credential."https://github.com".username = "Iver-rog";
+      credential.credentialStore = "cache";
     };
-    extraConfig.credential.helper = "manager";
-    extraConfig.credential."https://github.com".username = "Iver-rog";
-    extraConfig.credential.credentialStore = "cache";
+  };
+  programs.diff-so-fancy = {
+    enable = true;
+    enableGitIntegration = true;
   };
 
   home.file.".octaverc".text = ''
