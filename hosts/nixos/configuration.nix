@@ -84,6 +84,7 @@ in
         home.username = "${user}";
         home.homeDirectory = "/home/${user}";
         home.stateVersion = "24.05";
+        services.polkit-gnome.enable=true;
         
         # Add personal packages to home-manager
         home.packages = (import ../../packages.nix { inherit pkgs; }).packages;
