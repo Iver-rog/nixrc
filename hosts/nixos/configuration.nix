@@ -28,7 +28,8 @@ in
 
   # Desktop Environment
   services.displayManager.sddm.enable = true;
-  services.desktopManager.plasma6.enable = true;
+  services.displayManager.sddm.wayland.enable = true;
+  # services.desktopManager.plasma6.enable = true;
   console.keyMap = "no";
     services.xserver.xkb = {
     layout = "no";
@@ -53,7 +54,7 @@ in
   # Services
   services.printing.enable = true;
   services.flatpak.enable = true;
-  services.solaar.enable = true;
+  # services.solaar.enable = true;
   services.openssh.enable = true;
 
   # XDG Portal

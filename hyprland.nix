@@ -25,7 +25,6 @@
     hyprsunset
     rofi
     hyprpicker
-    gnome-icon-theme
   ];
 
   xdg.portal.enable = true;

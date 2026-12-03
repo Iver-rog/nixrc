@@ -34,7 +34,8 @@
     wl-clipboard-rs
 
     rofi
-    gnome-icon-theme
+    # gnome-icon-theme
+    kdePackages.breeze
   ];
 
   xdg.portal.enable = true;

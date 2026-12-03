@@ -12,9 +12,9 @@
     audacity
 
     # Productivity and office
-    libreoffice-qt6-fresh
+    libreoffice-qt
     joplin-desktop
-    zotero
+    # zotero
     calibre
 
     # Creative and design tools
